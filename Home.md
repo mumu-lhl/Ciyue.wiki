@@ -4,7 +4,7 @@ Welcome to the Ciyue wiki!
 
 ### English Page
 
-No
+[Wiki: Recommended Dictionaries](https://github.com/mumu-lhl/Ciyue/wiki/Recommended-Dictionaries)
 
 ### 中文页面
 

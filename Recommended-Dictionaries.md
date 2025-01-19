@@ -6,7 +6,7 @@ Feel free to add dictionaries :)
 
 ## Website
 
-- <https://mdx.mdict.org/>
+- [mdx.mdict.org](https://mdx.mdict.org/)
 
 ## English
 
